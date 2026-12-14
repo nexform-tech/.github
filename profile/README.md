@@ -95,8 +95,7 @@ then open it in the product line you have.
 ## License
 
 Every product repository is licensed under the
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Copyright ©
-2026 NEXFORM ROBOTICS.
+[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 <div align="center">
 
